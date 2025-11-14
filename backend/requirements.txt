@@ -1,0 +1,22 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.0
+python-multipart==0.0.9
+pydantic==2.8.0
+python-jose[cryptography]==3.3.0
+
+# ML Dependencies
+torch==2.3.0
+sentence-transformers==3.0.0
+river==0.21.0
+numpy==1.26.4
+scikit-learn==1.5.0
+onnxruntime==1.17.0
+
+# Media Processing
+opencv-python==4.10.0
+librosa==0.10.2
+pyscenedetect==0.6.4
+
+# Utilities
+python-dotenv==1.0.1
+requests==2.32.0
